@@ -1,0 +1,39 @@
+date_time,animal_type,label,display_label,confidence,risk,source
+2026-05-31 17:22:24,Cattle,healthy,Healthy,97.45,Low,upload
+2026-05-31 17:22:42,Cattle,ibk,Infectious Bovine Keratoconjunctivitis (IBK),98.99,Medium,upload
+2026-05-31 17:27:36,Cattle,foot_and_mouth,Foot and Mouth Disease,99.6,High,upload
+2026-05-31 17:28:55,Cattle,foot_and_mouth,Foot and Mouth Disease,99.62,High,upload
+2026-05-31 17:29:26,Cattle,foot_and_mouth,Foot and Mouth Disease,97.76,High,upload
+2026-05-31 17:29:50,Cattle,foot_and_mouth,Foot and Mouth Disease,92.79,High,upload
+2026-05-31 17:31:07,Cattle,lumpy_skin,Lumpy Skin Disease,97.98,High,upload
+2026-05-31 17:32:14,Poultry,salmonella,Salmonella,32.65,Medium,upload
+2026-05-31 17:32:33,Poultry,newcastle,Newcastle Disease,45.7,High,upload
+2026-05-31 17:32:59,Poultry,coccidiosis,Coccidiosis,62.36,Medium,upload
+2026-05-31 17:33:37,Poultry,newcastle,Newcastle Disease,95.29,High,upload
+2026-05-31 18:41:36,Cattle,healthy,Healthy,57.25,Low,camera
+2026-06-02 11:36:38,Cattle,healthy,Healthy,98.44,Low,upload
+2026-06-02 11:38:25,Cattle,healthy,Healthy,50.07,Low,camera
+2026-06-04 19:22:30,Cattle,foot_and_mouth,Foot and Mouth Disease,77.28,High,camera
+2026-06-04 19:47:56,Cattle,healthy,Healthy,95.46,Low,upload
+2026-06-04 19:48:53,Cattle,healthy,Healthy,43.84,Low,camera
+2026-06-04 20:36:50,Cattle,healthy,Healthy,95.46,Low,upload
+2026-06-04 20:38:26,Cattle,lumpy_skin,Lumpy Skin Disease,99.44,High,upload
+2026-06-04 20:40:11,Cattle,foot_and_mouth,Foot and Mouth Disease,64.15,High,camera
+2026-06-04 21:26:15,Cattle,foot_and_mouth,Foot and Mouth Disease,65.32,High,upload
+2026-06-04 21:30:09,Cattle,lumpy_skin,Lumpy Skin Disease,99.44,High,upload
+2026-06-04 21:35:22,Cattle,lumpy_skin,Lumpy Skin Disease,99.44,High,upload
+2026-06-04 21:35:48,Cattle,foot_and_mouth,Foot and Mouth Disease,65.32,High,upload
+2026-06-04 21:38:26,Cattle,lumpy_skin,Lumpy Skin Disease,99.44,High,upload
+2026-06-04 21:38:41,Cattle,foot_and_mouth,Foot and Mouth Disease,65.32,High,upload
+2026-06-04 21:39:06,Cattle,foot_and_mouth,Foot and Mouth Disease,64.15,High,camera
+2026-06-06 12:28:57,Cattle,lumpy_skin,Lumpy Skin Disease,72.28,High,upload
+2026-06-06 16:50:27,Poultry,healthy,Healthy,50.4,Low,camera
+2026-06-07 17:28:25,Cattle,foot_and_mouth,Foot and Mouth Disease,95.77,High,upload
+2026-06-09 03:52:51,Cattle,foot_and_mouth,Foot and Mouth Disease,99.93,High,upload
+2026-06-09 03:56:06,Cattle,lumpy_skin,Lumpy Skin Disease,87.71,High,camera
+2026-06-09 08:21:44,Poultry,healthy,Healthy,43.98,Low,camera
+2026-06-09 08:22:12,Cattle,healthy,Healthy,57.42,Low,camera
+2026-06-09 08:22:32,Goat,sore_mouth_orf,Sore Mouth / ORF,29.27,Medium,camera
+2026-06-09 08:22:38,Goat,sore_mouth_orf,Sore Mouth / ORF,27.84,Medium,camera
+2026-06-09 09:20:53,Cattle,healthy,Healthy,91.99,Low,camera
+2026-06-09 11:49:27,Cattle,foot_and_mouth,Foot and Mouth Disease,62.78,High,camera

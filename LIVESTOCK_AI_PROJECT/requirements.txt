@@ -1,0 +1,12 @@
+streamlit
+torch
+torchvision
+torchaudio
+pillow
+pandas
+numpy
+scikit-learn
+matplotlib
+opencv-python
+openai
+python-dotenv
